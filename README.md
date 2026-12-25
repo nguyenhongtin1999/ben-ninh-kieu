@@ -1,6 +1,6 @@
 # Bến Ninh Kiều 3D
 
-Đi bộ trong mô phỏng 3D Bến Ninh Kiều và Chợ Cần Thơ: 67 điểm nhìn nối thành một chuỗi, trưa, hoàng hôn và đêm.
+Đi bộ trong mô phỏng 3D Bến Ninh Kiều và Chợ Cần Thơ: 71 điểm nhìn nối thành một chuỗi, sáng, trưa, hoàng hôn và đêm.
 
 Xem tại: https://nguyenhongtin1999.github.io/ben-ninh-kieu/
 
